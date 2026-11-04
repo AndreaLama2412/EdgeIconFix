@@ -1,0 +1,18 @@
+# Local logs and runs
+*.log
+logs/
+output/
+
+# Editor / IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Test artifacts
+tests/.tmp/
